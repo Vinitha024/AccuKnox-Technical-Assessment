@@ -7,7 +7,8 @@ Submission structure for the AccuKnox technical assessment.
 - [Assignment 01 — Python exercises](Assignment-01/README.md)
 - [Assignment 02 — AI and LLM research](Assignment-02/README.md)
 - [Assignment 03 — Existing project showcase](Assignment-03/README.md)
-- [Evidence — existing generated charts](Evidence/README.md)
+- [Evidence and report figures](Evidence/README.md)
+- [Final Word report](Evidence/final-assessment-report.docx)
 
 ## Assignment 01
 
@@ -15,7 +16,7 @@ The existing Python implementations are preserved. See [Assignment-01](Assignmen
 
 ## Assignment 02
 
-Self-assessment ratings are LLM B, Deep Learning C, AI B, and Machine Learning B. Research answers and diagrams remain pending author submission.
+Self-assessment ratings are LLM B, Deep Learning C, AI B, and Machine Learning B. The report now supplies the self-assessment, chatbot and vector database research, and three diagrams. See [Assignment-02](Assignment-02/README.md).
 
 ## Assignment 03
 
@@ -23,11 +24,11 @@ The SIEM project is linked as an existing project showcase. Its repository is se
 
 ## Evidence status
 
-Existing generated charts are preserved. They are not fresh screenshots or proof of a new run. Execution screenshots and terminal evidence remain pending.
+The Evidence folder includes figures supplied in the final report: four execution captures/charts and three diagrams. These are supplied report figures, not newly captured screenshots. See [Evidence](Evidence/README.md).
 
 ## AI assistance
 
-AI assistance supported organization, documentation drafting, link checking, and review. The Python implementations were preserved. The author should review this disclosure against the assessment's policy and add any required tool, scope, or interaction details before submission.
+AI assistance supported technical guidance, organization, documentation drafting, link checking, and review. The supplied report states execution results are based on the supplied runs. The Python implementations were preserved. The author should review this disclosure against the assessment policy.
 
 ## Publication status
 
